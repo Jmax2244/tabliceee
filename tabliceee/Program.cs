@@ -4,11 +4,18 @@ class Program
 {
     static void Main()
     {
-        string[] imiona = { "Czarek", "Bartek", "Rysiu pysiu", "Marek", "Zosia" };
+        int[] liczby = { 2, 7, 10, 13, 4, 9 };
 
-        for (int i = imiona.Length - 1; i >= 0; i--)
+        int ileParzystych = 0;
+
+        foreach (int liczba in liczby)
         {
-            Console.WriteLine(imiona[i]);
+            if (liczba % 2 == 0)
+            {
+                ileParzystych++;
+            }
         }
+
+        Console.WriteLine("Liczb parzystych: " + ileParzystych);
     }
 }
