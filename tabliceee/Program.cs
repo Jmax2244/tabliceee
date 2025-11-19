@@ -1,9 +1,28 @@
-﻿int[] liczby = { 5, 10, 15, 20 };
-int suma = 0;
+﻿using System;
 
-for (int i = 0; i < liczby.Length; i++)
+class Program
 {
-    suma += liczby[i]; 
-}
+    static void Main()
+    {
+        int[] liczby = { 12, 5, 30, -2, 17 };
 
-Console.WriteLine("Suma liczb: " + suma);
+        int max = liczby[0];
+        int min = liczby[0];
+
+        for (int i = 1; i < liczby.Length; i++)
+        {
+            if (liczby[i] > max)
+            {
+                max = liczby[i];
+            }
+
+            if (liczby[i] < min)
+            {
+                min = liczby[i];
+            }
+        }
+
+        Console.WriteLine("Najwiekszy element: " + max);
+        Console.WriteLine("Najmniejszy element: " + min);
+    }
+}
