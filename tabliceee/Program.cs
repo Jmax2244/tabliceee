@@ -4,25 +4,11 @@ class Program
 {
     static void Main()
     {
-        int[] liczby = { 12, 5, 30, -2, 17 };
+        string[] imiona = { "Czarek", "Bartek", "Rysiu pysiu", "Marek", "Zosia" };
 
-        int max = liczby[0];
-        int min = liczby[0];
-
-        for (int i = 1; i < liczby.Length; i++)
+        for (int i = imiona.Length - 1; i >= 0; i--)
         {
-            if (liczby[i] > max)
-            {
-                max = liczby[i];
-            }
-
-            if (liczby[i] < min)
-            {
-                min = liczby[i];
-            }
+            Console.WriteLine(imiona[i]);
         }
-
-        Console.WriteLine("Najwiekszy element: " + max);
-        Console.WriteLine("Najmniejszy element: " + min);
     }
 }
